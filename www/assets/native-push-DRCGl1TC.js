@@ -1,0 +1,1 @@
+import"./index-BmtQcdK7.js";async function e(e,t){}export{e as initNativePushAfterAuth};

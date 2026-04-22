@@ -1,0 +1,15 @@
+{
+  "appId": "ru.altacare.altapens",
+  "appName": "AltaPens",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0,
+      "launchAutoHide": true,
+      "backgroundColor": "#f5efe6"
+    }
+  }
+}

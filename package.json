@@ -1,0 +1,29 @@
+{
+  "name": "altapens-mobile",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "paths": "node scripts/print-paths.mjs",
+    "build:web": "node scripts/run-web-build.mjs",
+    "sync": "node scripts/sync-web.mjs",
+    "prepare:www": "npm run build:web && npm run sync",
+    "cap:sync": "cap sync",
+    "cap:open:android": "cap open android",
+    "cap:open:ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor-community/http": "^1.4.1",
+    "@capacitor/android": "^7.2.0",
+    "@capacitor/core": "^7.2.0",
+    "@capacitor/ios": "^7.2.0",
+    "@capacitor/push-notifications": "^7.0.6",
+    "@capacitor/splash-screen": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.2.0",
+    "vitest": "^3.2.4"
+  }
+}

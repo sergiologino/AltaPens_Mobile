@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DmK8YfkX.js","./dist-BBU_xsFS.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./index-BmtQcdK7.js";import{n as t}from"./dist-BBU_xsFS.js";var n=t(`Http`,{web:()=>e(()=>import(`./web-DmK8YfkX.js`).then(e=>new e.HttpWeb),__vite__mapDeps([0,1]),import.meta.url),electron:()=>e(()=>import(`./web-DmK8YfkX.js`).then(e=>new e.HttpWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Http};
